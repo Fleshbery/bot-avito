@@ -1,0 +1,17 @@
+AVITO_CLIENT_ID=your_client_id
+AVITO_CLIENT_SECRET=your_client_secret
+AVITO_USER_ID=your_avito_user_id
+AVITO_API_BASE=https://api.avito.ru
+AVITO_WEBHOOK_SECRET=change-me-webhook
+ADMIN_TOKEN=change-me-admin
+
+LLM_BASE_URL=https://api.openai.com/v1
+LLM_API_KEY=your_llm_key
+LLM_MODEL=gpt-4o-mini
+
+DB_PATH=bot.sqlite3
+PRODUCTS_PATH=products.json
+KNOWLEDGE_PATH=knowledge.md
+MAX_HISTORY=12
+HANDOFF_KEYWORDS=человек,менеджер,оператор,позовите,перезвоните
+PORT=8000
